@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tasty Bite</title>
+<meta name="description" content="Tasty Bite crea apps útiles para el día a día: desde jugar bingo hasta proteger tus cuentas.">
+<meta property="og:title" content="Tasty Bite">
+<meta property="og:description" content="Tasty Bite crea apps útiles para el día a día: desde jugar bingo hasta proteger tus cuentas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cmask id='m'%3E%3Crect width='120' height='120' fill='white'/%3E%3Ccircle cx='110' cy='10' r='22'/%3E%3Ccircle cx='86' cy='4' r='10'/%3E%3Ccircle cx='114' cy='38' r='10'/%3E%3C/mask%3E%3Crect x='6' y='6' width='108' height='108' rx='32' fill='%2314122B' mask='url(%23m)'/%3E%3Ccircle cx='42' cy='58' r='7' fill='%23C6F432'/%3E%3Ccircle cx='72' cy='58' r='7' fill='%23C6F432'/%3E%3Cpath d='M36 80Q57 98 78 80' fill='none' stroke='%23C6F432' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth}
+a{color:#14122B}a:hover{text-decoration:none}
+:focus-visible{outline:3px solid #14122B;outline-offset:3px}
+.lang-btn{min-height:44px;min-width:48px;border-radius:22px;border:2px solid #14122B;font-family:Outfit,sans-serif;font-size:16px;font-weight:700;cursor:pointer;background:transparent;color:#14122B}
+.lang-btn[aria-pressed="true"]{background:#14122B;color:#FFF8EE}
+.f{animation:fl 3s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.e{transform-box:fill-box;transform-origin:center;animation:bl 3s infinite}
+@keyframes bl{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none !important}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Outfit', sans-serif; color: #14122B">
+<header style="background: #C6F432; padding: 0 clamp(20px, 6vw, 96px)">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0">
+<a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 28px; font-weight: 800; letter-spacing: -1px"><svg width="44" height="44" viewBox="0 0 120 120" style="flex: none" role="img" aria-label="Tasty Bite"><rect x="6" y="6" width="108" height="108" rx="32" fill="#14122B"/><circle cx="110" cy="10" r="22" fill="#C6F432"/><circle cx="86" cy="4" r="10" fill="#C6F432"/><circle cx="114" cy="38" r="10" fill="#C6F432"/><ellipse class="e" cx="42" cy="58" rx="6" ry="8" fill="#C6F432"/><ellipse class="e" cx="72" cy="58" rx="6" ry="8" fill="#C6F432"/><path d="M36 80 Q57 98 78 80" fill="none" stroke="#C6F432" stroke-width="8" stroke-linecap="round"/></svg>tasty bite</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 18px; font-weight: 700"><a href="#apps"><span data-i18n="navApps">Apps</span></a><a href="#nosotros"><span data-i18n="navAbout">Nosotros</span></a><a href="#contacto"><span data-i18n="navContact">Contacto</span></a>
+<div role="group" aria-label="Idioma / Language" style="display: flex; gap: 6px"><button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button><button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button></div></nav>
+</div>
+<section id="inicio" style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding: 56px 0 96px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start">
+<h1 style="margin: 0; font-size: clamp(44px, 7vw, 88px); font-weight: 800; line-height: 1; letter-spacing: -3px"><span data-i18n="heroTitle">Apps simples que resuelven cosas de verdad.</span></h1>
+<p style="margin: 0; font-size: 21px; line-height: 1.5; max-width: 520px"><span data-i18n="heroText">Tasty Bite crea apps útiles para el día a día: desde jugar bingo hasta proteger tus cuentas.</span></p>
+<a href="#apps" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 26px; background: #14122B; color: #FFF8EE; font-size: 18px; font-weight: 700; text-decoration: none"><span data-i18n="heroBtn">Ver nuestras apps</span></a>
+</div>
+<div style="flex: 0 1 260px; display: flex; justify-content: center"><svg class="f" width="240" height="240" viewBox="0 0 120 120" style="flex: none" role="img" aria-label="Tasty Bite"><rect x="6" y="6" width="108" height="108" rx="32" fill="#14122B"/><circle cx="110" cy="10" r="22" fill="#C6F432"/><circle cx="86" cy="4" r="10" fill="#C6F432"/><circle cx="114" cy="38" r="10" fill="#C6F432"/><ellipse class="e" cx="42" cy="58" rx="6" ry="8" fill="#C6F432"/><ellipse class="e" cx="72" cy="58" rx="6" ry="8" fill="#C6F432"/><path d="M36 80 Q57 98 78 80" fill="none" stroke="#C6F432" stroke-width="8" stroke-linecap="round"/></svg></div>
+</section>
+</header>
+<section id="apps" style="background: #FBF7EF; padding: 0 clamp(20px, 6vw, 96px); padding-top: 88px; padding-bottom: 88px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px"><h2 style="margin: 0; font-size: clamp(34px, 5vw, 56px); font-weight: 800; letter-spacing: -2px"><span data-i18n="appsTitle">Nuestras apps</span></h2><p style="margin: 0; font-size: 21px; line-height: 1.5"><span data-i18n="appsSub">Estamos desarrollando nuestras primeras apps.</span></p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px"><div style="background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><svg width="88" height="88" viewBox="0 0 120 120" style="flex: none" role="img" aria-label="Tasty Bite"><rect x="6" y="6" width="108" height="108" rx="32" fill="#6B3DF4"/><circle cx="110" cy="10" r="22" fill="#FFFFFF"/><circle cx="86" cy="4" r="10" fill="#FFFFFF"/><circle cx="114" cy="38" r="10" fill="#FFFFFF"/><circle cx="56" cy="66" r="27" fill="#FFF8EE"/><text x="56" y="77" text-anchor="middle" font-size="32" font-weight="800" font-family="Outfit, sans-serif" fill="#6B3DF4">7</text></svg><div style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #C6F432; font-size: 14px; font-weight: 700"><span data-i18n="dev">En desarrollo</span></div><h3 style="margin: 0; font-size: 24px; font-weight: 700"><span data-i18n="bingoN">Bingo Marino</span></h3><p style="margin: 0; font-size: 17px; line-height: 1.5"><span data-i18n="bingoD">Juega bingo con tus amigos y tu familia, donde quieras.</span></p></div><div style="background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><svg width="88" height="88" viewBox="0 0 120 120" style="flex: none" role="img" aria-label="Tasty Bite"><rect x="6" y="6" width="108" height="108" rx="32" fill="#0B7F72"/><circle cx="110" cy="10" r="22" fill="#FFFFFF"/><circle cx="86" cy="4" r="10" fill="#FFFFFF"/><circle cx="114" cy="38" r="10" fill="#FFFFFF"/><path d="M56 36 L82 46 V66 C82 82 70 91 56 97 C42 91 30 82 30 66 V46 Z" fill="#FFF8EE"/><path d="M44 66 L53 75 L69 56" fill="none" stroke="#0B7F72" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><div style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #C6F432; font-size: 14px; font-weight: 700"><span data-i18n="dev">En desarrollo</span></div><h3 style="margin: 0; font-size: 24px; font-weight: 700"><span data-i18n="secN">Stingray Cyber Shield</span></h3><p style="margin: 0; font-size: 17px; line-height: 1.5"><span data-i18n="secD">Protege tus cuentas y tus dispositivos de forma sencilla.</span></p></div><div style="background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><svg width="88" height="88" viewBox="0 0 120 120" style="flex: none" role="img" aria-label="Tasty Bite"><rect x="6" y="6" width="108" height="108" rx="32" fill="#2F6BFF"/><circle cx="110" cy="10" r="22" fill="#FFFFFF"/><circle cx="86" cy="4" r="10" fill="#FFFFFF"/><circle cx="114" cy="38" r="10" fill="#FFFFFF"/><path d="M56 36 C42 36 32 46 32 58 C32 74 56 98 56 98 C56 98 80 74 80 58 C80 46 70 36 56 36Z" fill="#FFF8EE"/><circle cx="56" cy="58" r="10" fill="#2F6BFF"/></svg><div style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #C6F432; font-size: 14px; font-weight: 700"><span data-i18n="dev">En desarrollo</span></div><h3 style="margin: 0; font-size: 24px; font-weight: 700"><span data-i18n="busN">Bus Track CR</span></h3><p style="margin: 0; font-size: 17px; line-height: 1.5"><span data-i18n="busD">Sigue tu autobús en el mapa y llega a tiempo.</span></p></div><div style="background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start"><svg width="88" height="88" viewBox="0 0 120 120" style="flex: none" role="img" aria-label="Tasty Bite"><rect x="6" y="6" width="108" height="108" rx="32" fill="#D6204A"/><circle cx="110" cy="10" r="22" fill="#FFFFFF"/><circle cx="86" cy="4" r="10" fill="#FFFFFF"/><circle cx="114" cy="38" r="10" fill="#FFFFFF"/><rect x="36" y="34" width="38" height="50" rx="6" fill="#FFF8EE"/><rect x="43" y="44" width="24" height="5" rx="2" fill="#D6204A"/><rect x="43" y="55" width="24" height="5" rx="2" fill="#D6204A"/><rect x="43" y="66" width="14" height="5" rx="2" fill="#D6204A"/><circle cx="76" cy="82" r="13" fill="#14122B"/><path d="M70 82 L74 86 L82 77" fill="none" stroke="#FFF8EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><div style="display: inline-block; padding: 4px 12px; border-radius: 14px; background: #C6F432; font-size: 14px; font-weight: 700"><span data-i18n="dev">En desarrollo</span></div><h3 style="margin: 0; font-size: 24px; font-weight: 700"><span data-i18n="cvN">ATS Pro CV</span></h3><p style="margin: 0; font-size: 17px; line-height: 1.5"><span data-i18n="cvD">Crea currículums listos para pasar los filtros de selección.</span></p></div></div>
+</div>
+</section>
+<section id="nosotros" style="background: #14122B; color: #FFF8EE; padding: 0 clamp(20px, 6vw, 96px); padding-top: 88px; padding-bottom: 88px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-size: clamp(34px, 5vw, 56px); font-weight: 800; letter-spacing: -2px; max-width: 760px"><span data-i18n="aboutTitle">Una familia de apps, una misma forma de hacer las cosas.</span></h2>
+<div style="display: flex; flex-wrap: wrap; gap: 32px"><div style="flex: 1 1 220px"><div style="font-size: 28px; font-weight: 800; color: #C6F432"><span data-i18n="v1">Simples</span></div><p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5"><span data-i18n="v1D">Cada app hace una cosa y la hace bien.</span></p></div><div style="flex: 1 1 220px"><div style="font-size: 28px; font-weight: 800; color: #C6F432"><span data-i18n="v2">Útiles</span></div><p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5"><span data-i18n="v2D">Resolvemos problemas del día a día.</span></p></div><div style="flex: 1 1 220px"><div style="font-size: 28px; font-weight: 800; color: #C6F432"><span data-i18n="v3">Amigables</span></div><p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5"><span data-i18n="v3D">Tecnología cercana, con un toque de buen humor.</span></p></div></div>
+</div>
+</section>
+<section id="contacto" style="background: #FBF7EF; padding: 0 clamp(20px, 6vw, 96px); padding-top: 88px; padding-bottom: 88px">
+<div style="max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: clamp(34px, 5vw, 56px); font-weight: 800; letter-spacing: -2px"><span data-i18n="contactTitle">¿Hablamos?</span></h2>
+<p style="margin: 0; font-size: 21px; line-height: 1.5"><span data-i18n="contactText">Escríbenos y cuéntanos qué necesitas.</span></p>
+<a href="mailto:tastybitecr@gmail.com" style="font-size: 26px; font-weight: 700">tastybitecr@gmail.com</a>
+</div>
+</section>
+<footer style="background: #14122B; color: #FFF8EE; padding: 0 clamp(20px, 6vw, 96px); padding-top: 28px; padding-bottom: 28px">
+<div style="max-width: 1120px; margin: 0 auto; font-size: 15px">© 2026 Tasty Bite. <span data-i18n="rights">Todos los derechos reservados</span>.</div>
+</footer>
+</div>
+<script>
+const T = {
+ "es": {
+  "navApps": "Apps",
+  "navAbout": "Nosotros",
+  "navContact": "Contacto",
+  "heroTitle": "Apps simples que resuelven cosas de verdad.",
+  "heroText": "Tasty Bite crea apps útiles para el día a día: desde jugar bingo hasta proteger tus cuentas.",
+  "heroBtn": "Ver nuestras apps",
+  "appsTitle": "Nuestras apps",
+  "appsSub": "Estamos desarrollando nuestras primeras apps.",
+  "dev": "En desarrollo",
+  "bingoN": "Bingo Marino",
+  "bingoD": "Juega bingo con tus amigos y tu familia, donde quieras.",
+  "secN": "Stingray Cyber Shield",
+  "secD": "Protege tus cuentas y tus dispositivos de forma sencilla.",
+  "busN": "Bus Track CR",
+  "busD": "Sigue tu autobús en el mapa y llega a tiempo.",
+  "cvN": "ATS Pro CV",
+  "cvD": "Crea currículums listos para pasar los filtros de selección.",
+  "aboutTitle": "Una familia de apps, una misma forma de hacer las cosas.",
+  "v1": "Simples",
+  "v1D": "Cada app hace una cosa y la hace bien.",
+  "v2": "Útiles",
+  "v2D": "Resolvemos problemas del día a día.",
+  "v3": "Amigables",
+  "v3D": "Tecnología cercana, con un toque de buen humor.",
+  "contactTitle": "¿Hablamos?",
+  "contactText": "Escríbenos y cuéntanos qué necesitas.",
+  "rights": "Todos los derechos reservados"
+ },
+ "en": {
+  "navApps": "Apps",
+  "navAbout": "About",
+  "navContact": "Contact",
+  "heroTitle": "Simple apps that solve real problems.",
+  "heroText": "Tasty Bite builds useful apps for everyday life: from playing bingo to protecting your accounts.",
+  "heroBtn": "See our apps",
+  "appsTitle": "Our apps",
+  "appsSub": "We are building our first apps.",
+  "dev": "In development",
+  "bingoN": "Bingo Marino",
+  "bingoD": "Play bingo with friends and family, wherever you are.",
+  "secN": "Stingray Cyber Shield",
+  "secD": "Protect your accounts and devices the easy way.",
+  "busN": "Bus Track CR",
+  "busD": "Follow your bus on the map and arrive on time.",
+  "cvN": "ATS Pro CV",
+  "cvD": "Create resumes built to pass applicant tracking systems.",
+  "aboutTitle": "A family of apps, one way of doing things.",
+  "v1": "Simple",
+  "v1D": "Each app does one thing and does it well.",
+  "v2": "Useful",
+  "v2D": "We solve everyday problems.",
+  "v3": "Friendly",
+  "v3D": "Approachable tech with a touch of humor.",
+  "contactTitle": "Let's talk",
+  "contactText": "Write to us and tell us what you need.",
+  "rights": "All rights reserved"
+ }
+};
+function setLang(l) {
+  document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = T[l][el.dataset.i18n]; });
+  document.querySelectorAll(".lang-btn").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === l ? "true" : "false"); });
+  document.documentElement.lang = l;
+  try { localStorage.setItem("tb-lang", l); } catch (e) {}
+}
+document.querySelectorAll(".lang-btn").forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
+var saved = null;
+try { saved = localStorage.getItem("tb-lang"); } catch (e) {}
+var start = saved || ((navigator.language || "es").slice(0, 2) === "en" ? "en" : "es");
+if (start !== "es") setLang(start);
+</script>
+</body>
+</html>
